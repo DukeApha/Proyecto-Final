@@ -1,0 +1,61 @@
+/* Fondo suave */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e8f0fe; /* azul pastel suave */
+  padding: 20px;
+}
+
+/* Tarjeta */
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+/* Inputs */
+.auth-input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  background: #f9fafb;
+}
+
+/* Botón */
+.auth-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: #2563eb; /* azul */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-button:hover {
+  background: #1e40af;
+}
+
+/* Link */
+.auth-link {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-error {
+  color: red;
+  margin-top: 10px;
+}

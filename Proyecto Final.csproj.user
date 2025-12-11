@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Formularios\Control Usuarios\UC_Clientes.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Formularios\Control Usuarios\UC_Reportes.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Formularios\Control Usuarios\Uc_Reservas.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Formularios\Control Usuarios\UC_Usuarios.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Formularios\FrmPrincipalUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Formularios\Login Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Formularios\Login Users.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Formularios\Registro de Usuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

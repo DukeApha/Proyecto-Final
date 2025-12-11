@@ -1,0 +1,30 @@
+/* REINICIO BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* QUITAMOS EL ESTILO RESPONSABLE DE BLOQUEAR EL DISEÑO */
+body {
+  width: 100%;
+  min-height: 100vh;
+  background: #f3f4f6;
+  font-family: system-ui, sans-serif;
+  display: block; /* Importante */
+}
+
+/* LINKS */
+a {
+  color: #0066ff;
+  text-decoration: none;
+}
+
+/* BOTONES */
+button {
+  cursor: pointer;
+}
+
+* {
+  font-family: "Inter", sans-serif;
+}

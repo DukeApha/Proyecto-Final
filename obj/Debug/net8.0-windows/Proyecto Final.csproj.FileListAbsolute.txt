@@ -1,0 +1,13 @@
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto Final.csproj.AssemblyReference.cache
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto_Final.Formularios.Control_Usuarios.UC_Clientes.resources
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto_Final.Formularios.Control_Usuarios.UC_Reportes.resources
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto_Final.Formularios.Control_Usuarios.Uc_Reservas.resources
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto_Final.Formularios.Control_Usuarios.UC_Usuarios.resources
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto_Final.Formularios.FrmPrincipalUser.resources
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto_Final.Formularios.Login_Admin.resources
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto_Final.Login.resources
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto_Final.Formularios.Registro_de_Usuarios.resources
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto_Final.Properties.Resources.resources
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto Final.csproj.GenerateResource.cache
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto Final.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luism\source\repos\Proyecto Final\Proyecto Final\obj\Debug\net8.0-windows\Proyecto Final.csproj.CoreCompileInputs.cache
